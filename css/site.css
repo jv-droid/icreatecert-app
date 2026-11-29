@@ -9,6 +9,7 @@
     --brand-pressed: #0C3B5E;
     --brand-soft: #EBF3FC;
     --brand-fg: #FFFFFF;
+    --brand-seal: #C8961E;
 
     --bg: #F5F5F5;
     --surface: #FFFFFF;
@@ -47,6 +48,7 @@
     --brand-pressed: #2886DE;
     --brand-soft: #0E2A45;
     --brand-fg: #0A0A0A;
+    --brand-seal: #E3B341;
     --bg: #1B1B1B;
     --surface: #262626;
     --surface-2: #2C2C2C;
@@ -111,10 +113,11 @@ h1, h2, h3 { font-family: var(--font-display); margin: 0; }
     border-bottom: 1px solid var(--stroke);
 }
 
-.brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; font-size: 16px; }
+.brand { position: relative; top: -4px; /* shares a baseline with the menu */ display: flex; align-items: flex-end; gap: 2px; color: var(--text); font: 600 20px/20px var(--font-display); letter-spacing: -.01em; }
 .brand:hover { text-decoration: none; }
-.brand-mark { width: 28px; height: 28px; border-radius: 6px; background: var(--brand); display: grid; place-items: center; color: var(--brand-fg); }
-.brand-mark svg { width: 18px; height: 18px; }
+.brand-i { flex: none; height: 23px; width: auto; aspect-ratio: 12 / 32; margin-bottom: 1px; }
+.brand-seal { fill: var(--brand-seal); }
+.brand-ribbon { fill: var(--brand); }
 
 .nav { display: flex; height: 100%; gap: 4px; }
 .nav a {
@@ -422,7 +425,7 @@ input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--brand); 
 
 @media (max-width: 640px) {
     .appbar { gap: 12px; padding: 0 16px; }
-    .brand > span:last-child { display: none; }
+    .brand-rest { display: none; }
     .panel-foot { position: sticky; bottom: 0; z-index: 5; box-shadow: 0 -2px 8px rgba(0, 0, 0, .08); }
     .page { padding: 20px 16px 40px; }
     .hero h1 { font-size: 30px; line-height: 38px; }
