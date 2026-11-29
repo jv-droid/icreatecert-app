@@ -238,8 +238,8 @@ input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--brand); 
     align-items: center;
     padding: 24px 0 40px;
 }
-.hero h1 { font-size: 40px; line-height: 48px; font-weight: 600; letter-spacing: -.01em; }
-.hero p { margin: 14px 0 26px; font-size: 16px; line-height: 24px; color: var(--text-2); max-width: 520px; }
+.hero > div > h1 { font-size: 40px; line-height: 48px; font-weight: 600; letter-spacing: -.01em; }
+.hero > div > p { margin: 14px 0 26px; font-size: 16px; line-height: 24px; color: var(--text-2); max-width: 520px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .hero-art { position: relative; }
 .hero-art .cert-viewport { border-radius: var(--r-md); box-shadow: var(--shadow-28); overflow: hidden; }
@@ -428,7 +428,7 @@ input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--brand); 
     .brand-rest { display: none; }
     .panel-foot { position: sticky; bottom: 0; z-index: 5; box-shadow: 0 -2px 8px rgba(0, 0, 0, .08); }
     .page { padding: 20px 16px 40px; }
-    .hero h1 { font-size: 30px; line-height: 38px; }
+    .hero > div > h1 { font-size: 30px; line-height: 38px; }
     .section-head { flex-direction: column; align-items: flex-start; }
     .stage-bar .title-input { max-width: none; flex: 1 1 100%; }
 }
