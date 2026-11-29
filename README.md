@@ -5,6 +5,9 @@ design, then download a PDF or PNG, print, or create up to 500 certificates from
 
 Templates you save, and the names you type, stay in your own browser.
 
+Visits are counted with [GoatCounter](https://www.goatcounter.com), without cookies. It is never sent
+names or certificates.
+
 This repository holds the finished website files. They are generated, so changes made here by hand
 are replaced by the next update.
 
